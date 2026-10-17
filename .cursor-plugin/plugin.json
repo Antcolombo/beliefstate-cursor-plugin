@@ -1,0 +1,33 @@
+{
+  "name": "beliefstate",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Find stock research, compare investor theses, and trace dated evidence, catalysts, risks and belief changes.",
+  "author": {
+    "name": "BELIEFSTATE LLC"
+  },
+  "homepage": "https://beliefstate.ai",
+  "keywords": [
+    "stock-research",
+    "investment-research",
+    "investor-theses",
+    "evidence",
+    "catalysts",
+    "mcp"
+  ],
+  "logo": "assets/beliefstate-icon-bone.png",
+  "mcpServers": "mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "BELIEFSTATE_API_KEY": {
+        "type": "string",
+        "title": "BeliefState API key",
+        "description": "Your BeliefState account API key. Research uses your account allowance or prepaid credit."
+      }
+    },
+    "required": [
+      "BELIEFSTATE_API_KEY"
+    ]
+  }
+}
