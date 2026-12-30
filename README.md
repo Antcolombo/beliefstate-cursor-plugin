@@ -1,37 +1,37 @@
-# BeliefState for Cursor
+# BeliefState
 
-Find stock research, compare investor theses, and trace what changed using dated
-evidence, catalysts, risks, and invalidation conditions.
+Compare published analyst research and investor views with sources.
 
-This plugin connects Cursor to the hosted BeliefState MCP service. It contains
-configuration and an icon; research, authentication, and billing stay with
-BeliefState.
+See who published a stock thesis, when it appeared and what changed. Check the reasoning behind a price target, the catalysts an author expects and the risks that could change their view. Coverage varies by company and source. Access to full broker reports depends on the publisher.
 
-## Setup
+For example, Nicholas Mugalli’s September 1, 2026 Broadcom preview gave no price target. His September 3 follow-up introduced a $600 target. BeliefState first recorded both posts on September 4. The saved records show no deadline for the target.
 
-1. Create or sign in to your [BeliefState account](https://beliefstate.ai/connect).
-2. Create a BeliefState API key in your account settings.
-3. Configure `BELIEFSTATE_API_KEY` in Cursor's plugin settings. Never put the key
-   in a prompt or commit it to Git.
-4. Enable the BeliefState MCP server. Check available company coverage before
-   requesting research.
+Find stock ideas by theme, compare companies or check an ETF’s holdings. Review earnings, filings, guidance and financial results. Look up returns against SPY, insider trades, institutional holdings, options activity and short interest. Keep private portfolio details out of research requests.
 
-Company coverage checks are free. Research requests use your account's research
-allowance or prepaid credits. An API key is required.
+A BeliefState account is required. You can check company snapshots and SEC filing links. Investor research requires your permission to use a credit. BeliefState does not place trades.
 
-## Example requests
+Not financial advice.
 
-- Compare the available bull and bear cases for a company and show the evidence.
-- Trace how published investor views changed over a specified period.
-- Explain a thesis's catalysts, risks, invalidation conditions, and coverage gaps.
+## Get started in Cursor
 
-Keep source publication dates separate from when BeliefState observed a source.
-Published views, self-reported positions, and verified executions are different
-evidence types. Missing coverage stays unknown. BeliefState does not place trades.
+1. [Sign in to BeliefState](https://beliefstate.ai/connect) and [create an API key](https://beliefstate.ai/account?view=overview#api-keys).
+2. Set `BELIEFSTATE_API_KEY` in Cursor’s plugin settings. Keep the key out of prompts and Git.
+3. Enable the BeliefState MCP server. Try a free company snapshot or SEC filing lookup before using a credit.
 
-[MCP documentation](https://docs.beliefstate.ai/guides/mcp-server) ·
-[Privacy](https://beliefstate.ai/privacy) · [Terms](https://beliefstate.ai/terms) ·
-[Support](https://beliefstate.ai/contact)
+## Try these questions
 
-The MIT license covers this package's configuration and documentation. Access to
-the hosted service and research data follows the BeliefState terms linked above.
+- “Use one credit to find analyst research on NVIDIA. Cite the author, date, risks and any stated price target.”
+- “Use one credit to find a stock tied to AI spending. Who’s bullish, what could go wrong, and where’s the source?”
+- “What does this ETF hold, and where is its exposure concentrated? Cite the holdings date.”
+
+## How it works
+
+Cursor connects to the same account tools as ChatGPT at https://beliefstate.ai/mcp. BeliefState handles authentication, research and billing. Check the cost before you approve the use of your allowance or credits.
+
+Keep publication dates separate from when BeliefState first recorded a source. Published views, self-reported positions and verified trades are different kinds of evidence. Gaps in coverage may leave earlier views unknown.
+
+[MCP documentation](https://docs.beliefstate.ai/guides/mcp-server) · [Privacy](https://beliefstate.ai/privacy) · [Terms](https://beliefstate.ai/terms) · [Support](https://beliefstate.ai/contact)
+
+The [MIT license](LICENSE) covers this package’s configuration and documentation. The BeliefState terms govern access to the hosted service and research data.
+
+BeliefState LLC
