@@ -1,7 +1,7 @@
 {
   "name": "beliefstate",
   "displayName": "BeliefState",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": "MIT",
   "description": "Analyst research with sources",
   "author": {
@@ -34,6 +34,7 @@
     "short interest"
   ],
   "logo": "assets/beliefstate-icon-bone.png",
+  "skills": "./skills/beliefstate-research",
   "mcpServers": "mcp.json",
   "variables": {
     "type": "object",

@@ -14,6 +14,8 @@ Not financial advice.
 
 ## Get started in Cursor
 
+Install the BeliefState plugin to get the [research skill](skills/beliefstate-research/SKILL.md) and MCP server configuration together. The skill helps Cursor choose tools and cite sources.
+
 1. [Sign in to BeliefState](https://beliefstate.ai/connect) and [create an API key](https://beliefstate.ai/account?view=overview#api-keys).
 2. Set `BELIEFSTATE_API_KEY` in Cursor’s plugin settings. Keep the key out of prompts and Git.
 3. Enable the BeliefState MCP server. Try a free company snapshot or SEC filing lookup before using a credit.
@@ -32,6 +34,6 @@ Keep publication dates separate from when BeliefState first recorded a source. P
 
 [MCP documentation](https://docs.beliefstate.ai/guides/mcp-server) · [Privacy](https://beliefstate.ai/privacy) · [Terms](https://beliefstate.ai/terms) · [Support](https://beliefstate.ai/contact)
 
-The [MIT license](LICENSE) covers this package’s configuration and documentation. The BeliefState terms govern access to the hosted service and research data.
+The [MIT license](LICENSE) covers the plugin configuration and this README. The research skill uses [MIT-0](https://spdx.org/licenses/MIT-0.html), as declared in its frontmatter. The BeliefState terms govern access to the hosted service and research data.
 
 BeliefState LLC
